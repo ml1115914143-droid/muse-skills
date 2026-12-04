@@ -1,0 +1,8 @@
+name: remotion-video
+title: Remotion 代码做视频
+description: 用 React + TypeScript 写代码批量做视频（官方 Agent Skills + 引擎）：卡片转盘宣传片、测试题结果视频最合适；装在老大 Windows 电脑上，3 人以上团队要付费。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/remotion-dev/skills
+source_entry: "Jonny @Jonnyhlkw 2026-11-26 动效帖第 03、14 条"
+installed_at: "2026-11-28"

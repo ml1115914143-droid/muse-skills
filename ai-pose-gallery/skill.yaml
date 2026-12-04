@@ -1,0 +1,8 @@
+name: ai-pose-gallery
+title: AI 姿势图库
+description: 中文 AI 角色三合一参考库：1439 组姿势白模加深度图、3224 套服装、1499 位人像，合成台拼人像服装姿势配方，ControlNet 深度图可用，只用 SFW 模式。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/anhao/ai-pose-gallery-zh
+source_entry: "Felix @Feljoy_ix 2026-11-27"
+installed_at: "2026-11-28"

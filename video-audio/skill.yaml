@@ -1,0 +1,8 @@
+name: video-audio
+title: 视频配乐卡点
+description: librosa 抓歌曲鼓点、BPM 做卡点 + Openverse 免 Key 搜免费音效音乐；变装视频和宣传片的配乐卡点就靠它俩，商用要过滤许可证。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/librosa/librosa
+source_entry: "Jonny @Jonnyhlkw 2026-11-26 动效帖第 17、18 条"
+installed_at: "2026-11-28"

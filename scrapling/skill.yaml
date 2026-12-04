@@ -1,0 +1,8 @@
+name: scrapling
+title: Scrapling 网页抓取
+description: 用 Scrapling 抓公开网页做选题和对标，取字段转干净 Markdown；只抓公开内容，须装在电脑上，Muse 里无直连 MCP。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/D4Vinci/Scrapling
+source_entry: "Jonny @Jonnyhlkw 2026-11-28"
+installed_at: "2026-11-28"

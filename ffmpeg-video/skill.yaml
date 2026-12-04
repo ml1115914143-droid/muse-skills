@@ -1,0 +1,8 @@
+name: ffmpeg-video
+title: FFmpeg 视频转码导出
+description: 全能音视频命令行工具：转格式、压制、裁剪、拼接、抽帧、烧字幕；成片最后的导出压制都靠它，装在老大 Windows 电脑上。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/FFmpeg/FFmpeg
+source_entry: "Jonny @Jonnyhlkw 2026-11-26 动效帖第 20 条"
+installed_at: "2026-11-28"

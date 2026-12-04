@@ -1,0 +1,8 @@
+name: muse-skills-multi-platform
+title: 自媒体人一稿多平台
+description: 一篇原稿改成小红书、X、抖音三版，按各平台习惯重写标题正文标签，只改稿不发帖。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "239"
+installed_at: "2026-11-28"

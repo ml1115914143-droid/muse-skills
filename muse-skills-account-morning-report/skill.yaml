@@ -1,0 +1,8 @@
+name: muse-skills-account-morning-report
+title: 账号数据早报
+description: 每天早上把小红书和 X 昨天的播放、互动、涨粉汇总成三行，最好最差各写一句原因猜测，数据以老大手机 App 为准。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "099"
+installed_at: "2026-11-28"

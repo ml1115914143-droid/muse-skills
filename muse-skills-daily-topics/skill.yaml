@@ -1,0 +1,8 @@
+name: muse-skills-daily-topics
+title: 每日选题清单
+description: 每天早上筛一遍热点和账号相关话题，给小红书测试题和 X 发 5 个可写选题，老大挑一条再动手。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "097"
+installed_at: "2026-11-28"

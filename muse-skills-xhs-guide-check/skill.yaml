@@ -1,0 +1,8 @@
+name: muse-skills-xhs-guide-check
+title: 小红书攻略去水分
+description: 把小红书笔记正文卖点和评论区真实反馈分开看，广告话术标出来，最后给一句值得去还是避雷。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "150"
+installed_at: "2026-11-28"

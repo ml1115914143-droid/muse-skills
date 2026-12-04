@@ -1,0 +1,8 @@
+name: muse-skills-competitor-watch
+title: 对标账号动态监控
+description: 盯老大定的对标账号，互动明显跑量的立刻报并拆解可抄的点，普通更新周末汇总一次。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "100"
+installed_at: "2026-11-28"

@@ -1,0 +1,8 @@
+name: muse-skills-wechat-screenshot-search
+title: 微信聊天记录找东西
+description: 靠老大发来的微信截图抠出谈好的价格、时间和地址并存好，以后问起来按存好的记录回，不直连微信。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "141"
+installed_at: "2026-11-28"

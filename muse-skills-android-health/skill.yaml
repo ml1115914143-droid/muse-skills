@@ -1,0 +1,8 @@
+name: muse-skills-android-health
+title: 安卓健康直接问
+description: 直接问安卓手机 Health Connect 同步的步数、睡眠、锻炼和心率，做趋势总结，不做诊断。
+category: Health and fitness
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "121"
+installed_at: "2026-11-28"

@@ -1,0 +1,8 @@
+name: cobalt-video-download
+title: Cobalt 公开视频下载
+description: 开源公开视频下载服务（自己部署，API + 网页前端）：下 YouTube、TikTok、X、Ins、B站等公开爆款视频做参考库，拆解钩子与节奏；不自动找爆款，不直连 Muse 聊天。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/imputnet/cobalt
+source_entry: "Jonny @Jonnyhlkw 2026-11-28 Cobalt 帖"
+installed_at: "2026-11-29"

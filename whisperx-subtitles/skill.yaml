@@ -1,0 +1,8 @@
+name: whisperx-subtitles
+title: WhisperX 自动字幕
+description: 语音转录加逐词时间戳和说话人区分，口播、vlog、直播切片的字幕不用手打时间轴；Python 工具，装在老大 Windows 电脑上，GPU 优先，中文支持。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/m-bain/whisperX
+source_entry: "Jonny @Jonnyhlkw 2026-11-26 动效帖第 19 条"
+installed_at: "2026-11-28"

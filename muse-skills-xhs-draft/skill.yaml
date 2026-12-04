@@ -1,0 +1,8 @@
+name: muse-skills-xhs-draft
+title: 一键生成小红书草稿
+description: 给小红书测试题笔记出草稿：3 个标题备选加正文加标签，只出草稿不发帖，价格 0.99 元走网盘发货。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "226"
+installed_at: "2026-11-28"

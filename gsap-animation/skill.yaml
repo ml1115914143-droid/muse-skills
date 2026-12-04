@@ -1,0 +1,8 @@
+name: gsap-animation
+title: GSAP 网页动画
+description: 网页动画行业标杆 JS 库（时间轴、滚动触发、文字逐字出现）：空间和落地页的动效就用它；全部插件免费，但许可证是 GreenSock 自有协议、不是 MIT。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/greensock/GSAP
+source_entry: "Jonny @Jonnyhlkw 2026-11-26 动效帖第 13 条"
+installed_at: "2026-11-28"

@@ -1,0 +1,8 @@
+name: muse-skills-baidu-disk-index
+title: 百度网盘目录表
+description: 把老大贴来的网盘链接和文件名汇成带分类备注的目录表，报关键词就能定位，网盘无接口转存下载须本人点。
+category: Work and knowledge
+include_in_prompt: false
+source: https://github.com/jasonbitsmith/muse-skills
+source_entry: "081"
+installed_at: "2026-11-28"
