@@ -1,0 +1,29 @@
+# Glossary: YouTube Channel Growth
+
+- **Affiliate link**: a tracked link that pays the owner a commission on a sale; must be disclosed (ch07).
+- **Audience stage (awareness)**: how much a viewer knows of the problem and the solution; early-stage pieces attract, late-stage pieces convert (ch07).
+- **B-roll**: supporting footage laid over the spoken track (ch05).
+- **Batching**: doing one kind of task for several pieces in one session (ch05).
+- **Browse traffic**: views from home and suggested surfaces, driven by viewer history and curiosity (ch02).
+- **Buffer**: a stock of finished, unpublished pieces (ch05).
+- **Chapters**: timestamped sections of a piece that help viewers and search find a part (ch06).
+- **Click rate (CTR)**: clicks divided by impressions; compare like with like (ch03).
+- **Content gap**: a question with few good answers (ch02).
+- **Hook / opening**: the first seconds that confirm the promise and show the value (ch04).
+- **Intent (search)**: informational, navigational, commercial or transactional (ch02).
+- **Lead magnet**: a small free resource given in exchange for an email (ch07).
+- **Long-tail keyword**: a longer, more specific query with less competition and lower volume (ch02).
+- **Master piece**: a long piece from which short pieces and posts are derived (ch06).
+- **Niche**: a specific person with a specific problem and a checkable result (ch01).
+- **Open loop**: a question or promise raised early and resolved later (ch04).
+- **Packaging**: title, thumbnail and opening taken together (ch03).
+- **Pattern interrupt**: a change of image, sound or angle that renews attention (ch04).
+- **Promise**: what the title and thumbnail say the viewer will get (ch03).
+- **Retention curve**: the share of viewers still watching at each moment of a piece (ch04).
+- **Reps**: repetitions; the number of pieces made and reviewed, as the source of skill (ch05).
+- **Search traffic**: views from the platform's search results for a query (ch02).
+- **Session time**: how long a viewer keeps watching on the platform after starting your piece (ch04, ch06).
+- **Safe area**: the central region of a banner or thumbnail that stays visible on every device (ch01, ch03).
+- **Pinned comment**: a comment fixed at the top, carrying one action (ch06).
+- **Owned audience**: people you can reach without a platform's permission, such as an email list (ch07).
+- **Watch time**: total time viewers spend watching, alongside average duration and retention (ch04).
